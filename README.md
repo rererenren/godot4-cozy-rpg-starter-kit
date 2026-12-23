@@ -78,6 +78,8 @@ Want step-by-step architecture walkthroughs or matching 16x16/32x32 pixel art, 9
   [FREE Cozy RPG Village + Dungeon + Interiors Starter (itch.io)](https://reikasuzuki.itch.io/free-cozy-rpg-village-tileset-sample)
 - **Complete 8-Pillar Cozy RPG Asset Bundle (964 Files — Tiles, Sprites, UI, 224 Icons, 60 VFX, 76 SFX)**:
   [Cozy RPG Complete 8-Pillar Bundle (itch.io)](https://itch.io/s/238129/cozy-rpg-8-pillar-bundle-tiles-sprites-ui-vfx-sfx)
+- **Follow for New Free Godot 4 Releases & Sales**:
+  [Subscribe on Gumroad](https://rererenren.gumroad.com/subscribe)
 
 ---
 
