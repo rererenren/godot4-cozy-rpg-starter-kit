@@ -1,0 +1,26 @@
+; Engine configuration file.
+; Best edited using the Godot 4.3+ Editor.
+
+config_version=5
+
+[application]
+
+config/name="Cozy RPG Starter Kit (Godot 4.3+)"
+config/description="Modular MIT-licensed Godot 4.3+ starter systems for 2D Cozy RPGs: Dialogue Box, Stackable Inventory, Pixel-Snapped Camera, Day/Night Cycle, EventBus & SFX Pool."
+run/main_scene="res://addons/cozy_rpg_starter/demo/cozy_rpg_demo.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.png"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/cozy_rpg_starter/plugin.cfg")
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0

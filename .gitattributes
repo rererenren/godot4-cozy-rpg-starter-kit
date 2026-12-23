@@ -1,0 +1,6 @@
+# Normalize line endings for cross-platform Godot 4 projects
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.wav binary
