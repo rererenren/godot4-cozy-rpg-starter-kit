@@ -70,10 +70,12 @@ $CozyPixelCamera.add_trauma(0.5)
 
 Want step-by-step architecture walkthroughs or matching 16x16/32x32 pixel art, 9-Slice UI, 224 RPG icons, 60 animated VFX flipbooks, and 76 WAV sound effects?
 
-- **Book 1 (Kindle eBook — FREE Dec 22–26 PST / Paperback $19.99)**:
+- **Book 1 (Kindle eBook — 🏆 #1 in Computer Games Programming on Amazon, FREE Dec 22–26 PST / Paperback $19.99)**:
   [Godot 4 2D Cozy RPG Development Handbook (Amazon)](https://www.amazon.com/dp/B0HX13RR53) | [6x9 Print Paperback](https://www.amazon.com/dp/B0HX4B5LY6)
 - **Book 2 (+ 28 Drop-In Production GDScript 4.3+ Files)**:
   [Godot 4 2D Cozy RPG Systems Handbook: Dialogue, Quests, Save/Load & Farming (Gumroad)](https://rererenren.gumroad.com/l/godot4-cozy-rpg-systems-vol2)
+- **Epic Games Fab Official Store (NOW LIVE — Unity `.unitypackage` + Raw Multi-Engine ZIP)**:
+  [Cozy RPG Complete 8-Pillar 2D Pixel Art, UI, VFX & Audio Bundle on Fab](https://www.fab.com/listings/71180805-6c3f-456e-80ac-72722e0f0ff0)
 - **Free Pixel Starter Art Pack ($0)**:
   [FREE Cozy RPG Village + Dungeon + Interiors Starter (itch.io)](https://reikasuzuki.itch.io/free-cozy-rpg-village-tileset-sample)
 - **Complete 8-Pillar Cozy RPG Asset Bundle (964 Files — Tiles, Sprites, UI, 224 Icons, 60 VFX, 76 SFX)**:
