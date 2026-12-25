@@ -75,7 +75,9 @@ Want step-by-step architecture walkthroughs or matching 16x16/32x32 pixel art, 9
 - **Book 2 (+ 28 Drop-In Production GDScript 4.3+ Files)**:
   [Godot 4 2D Cozy RPG Systems Handbook: Dialogue, Quests, Save/Load & Farming (Gumroad)](https://rererenren.gumroad.com/l/godot4-cozy-rpg-systems-vol2)
 - **Epic Games Fab Official Store (NOW LIVE — Unity `.unitypackage` + Raw Multi-Engine ZIP)**:
-  [Cozy RPG Complete 8-Pillar 2D Pixel Art, UI, VFX & Audio Bundle on Fab](https://www.fab.com/listings/71180805-6c3f-456e-80ac-72722e0f0ff0)
+  [Cozy RPG Ultimate Bundle on itch.io (Winter Sale 2026 -35% OFF + v2.0 28-Script Pro Systems Kit!)](https://itch.io/s/238129/cozy-rpg-ultimate-asset-bundle)
+- **Standalone 28-Script Pro Systems Kit (`project.godot` + Dialogue, Quests, Shops, Crafting, NPC Schedules & Save/Load)**:
+  [Godot 4.3+ Cozy RPG Pro Systems Kit on Gumroad](https://rererenren.gumroad.com/l/godot4-cozy-rpg-systems-vol2)
 - **Free Pixel Starter Art Pack ($0)**:
   [FREE Cozy RPG Village + Dungeon + Interiors Starter (itch.io)](https://reikasuzuki.itch.io/free-cozy-rpg-village-tileset-sample)
 - **Complete 8-Pillar Cozy RPG Asset Bundle (964 Files — Tiles, Sprites, UI, 224 Icons, 60 VFX, 76 SFX)**:
