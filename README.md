@@ -23,15 +23,15 @@ A runnable demo scene is included at `addons/cozy_rpg_starter/demo/cozy_rpg_demo
 
 ## Installation
 
-### Option 1: Godot Asset Library (Recommended)
+### Option 1: Manual Installation (Recommended)
+1. Download the latest release or clone this repository.
+2. Copy the `addons/cozy_rpg_starter/` folder into your project's `res://addons/` directory.
+3. Enable **Cozy RPG Starter Kit** under `Project -> Project Settings -> Plugins`.
+
+### Option 2: Godot Asset Library
 1. Open your **Godot 4.3+** project and click the **AssetLib** tab.
 2. Search for **Cozy RPG Starter Kit** and click **Download -> Install**.
 3. Enable **Cozy RPG Starter Kit** under `Project -> Project Settings -> Plugins`.
-
-### Option 2: Manual Installation
-1. Download the latest release or clone this repository.
-2. Copy the `addons/cozy_rpg_starter/` folder into your project's `res://addons/` directory.
-3. Enable the plugin in `Project -> Project Settings -> Plugins`.
 
 ---
 
@@ -66,24 +66,22 @@ $CozyPixelCamera.add_trauma(0.5)
 
 ---
 
-## Companion Books & 2D Cozy RPG Art Assets (Optional)
+## Companion Books, Full 28-Script Systems Kit & 2D Cozy RPG Assets (Optional)
 
-Want step-by-step architecture walkthroughs or matching 16x16/32x32 pixel art, 9-Slice UI, 224 RPG icons, 60 animated VFX flipbooks, and 76 WAV sound effects?
+Want step-by-step architecture walkthroughs, a 28-module production GDScript stack, or palette-matched 16x16/32x32 pixel art, 9-Slice UI, 224 RPG icons, 60 animated VFX flipbooks, and 76 WAV sound effects?
 
-- **Book 1 (Kindle eBook — 🏆 #1 in Computer Games Programming on Amazon, FREE Dec 22–26 PST / Paperback $19.99)**:
-  [Godot 4 2D Cozy RPG Development Handbook (Amazon)](https://www.amazon.com/dp/B0HX13RR53) | [6x9 Print Paperback](https://www.amazon.com/dp/B0HX4B5LY6)
-- **Book 2 (+ 28 Drop-In Production GDScript 4.3+ Files)**:
-  [Godot 4 2D Cozy RPG Systems Handbook: Dialogue, Quests, Save/Load & Farming (Gumroad)](https://rererenren.gumroad.com/l/godot4-cozy-rpg-systems-vol2)
-- **Epic Games Fab Official Store (NOW LIVE — Unity `.unitypackage` + Raw Multi-Engine ZIP)**:
-  [Cozy RPG Ultimate Bundle on itch.io (Winter Sale 2026 -35% OFF + v2.0 28-Script Pro Systems Kit!)](https://itch.io/s/238129/cozy-rpg-ultimate-asset-bundle)
-- **Standalone 28-Script Pro Systems Kit (`project.godot` + Dialogue, Quests, Shops, Crafting, NPC Schedules & Save/Load)**:
-  [Godot 4.3+ Cozy RPG Pro Systems Kit on Gumroad](https://rererenren.gumroad.com/l/godot4-cozy-rpg-systems-vol2)
-- **Free Pixel Starter Art Pack ($0)**:
-  [FREE Cozy RPG Village + Dungeon + Interiors Starter (itch.io)](https://reikasuzuki.itch.io/free-cozy-rpg-village-tileset-sample)
-- **Complete 8-Pillar Cozy RPG Asset Bundle (964 Files — Tiles, Sprites, UI, 224 Icons, 60 VFX, 76 SFX)**:
-  [Cozy RPG Complete 8-Pillar Bundle (itch.io)](https://itch.io/s/238129/cozy-rpg-8-pillar-bundle-tiles-sprites-ui-vfx-sfx)
-- **Follow for New Free Godot 4 Releases & Sales**:
-  [Subscribe on Gumroad](https://rererenren.gumroad.com/subscribe)
+- **Book 1 — Godot 4 2D Cozy RPG Development Handbook (Amazon Kindle & 6x9 Print)**:
+  [Kindle eBook](https://www.amazon.com/dp/B0HX13RR53) | [6x9 Paperback Print](https://www.amazon.com/dp/B0HX4B5LY6)
+- **Book 2 — Godot 4 2D Cozy RPG Systems Handbook (Amazon Kindle & 6x9 Print)**:
+  Branching dialogue graphs, data-driven quests, shops, crafting, seasons, NPC schedules & atomic save/load — [Kindle eBook](https://www.amazon.com/dp/B0HXYV6WSY) | [6x9 Paperback Print](https://www.amazon.com/dp/B0HXYRLCM9)
+- **Standalone 28-Script Pro Systems Kit (`project.godot` + 8 Autoloads + Offline API Explorer)**:
+  [Godot 4.3+ Cozy RPG Pro Systems Kit on Gumroad](https://rererenren.gumroad.com/l/godot4-cozy-rpg-systems-vol2) | [FREE 6-Script Core Starter ($0)](https://rererenren.gumroad.com/l/godot4-cozy-rpg-core-starter-free)
+- **Complete 8-Pillar Cozy RPG Art + UI + VFX + Audio Bundle (itch.io)**:
+  [Cozy RPG Ultimate Bundle on itch.io](https://itch.io/s/238129/cozy-rpg-ultimate-bundle-tiles16-spritesuiiconssfxvfx)
+- **Free Pixel Starter Art + Runnable Core Scripts ($0 on itch.io)**:
+  [FREE Cozy RPG Village + Dungeon + Interiors Starter](https://reikasuzuki.itch.io/free-cozy-rpg-village-tileset-sample) | [All TOKURAVE STUDIO Packs](https://reikasuzuki.itch.io/)
+- **Follow New Releases**:
+  [Bluesky (@tokurave.bsky.social)](https://bsky.app/profile/tokurave.bsky.social) | [Subscribe on Gumroad](https://rererenren.gumroad.com/subscribe)
 
 ---
 
