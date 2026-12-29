@@ -76,6 +76,10 @@ Want step-by-step architecture walkthroughs, a 28-module production GDScript sta
   Branching dialogue graphs, data-driven quests, shops, crafting, seasons, NPC schedules & atomic save/load — [Kindle eBook](https://www.amazon.com/dp/B0HXYV6WSY) | [6x9 Paperback Print](https://www.amazon.com/dp/B0HXYRLCM9)
 - **Standalone 28-Script Pro Systems Kit (`project.godot` + 8 Autoloads + Offline API Explorer)**:
   [Godot 4.3+ Cozy RPG Pro Systems Kit on Gumroad](https://rererenren.gumroad.com/l/godot4-cozy-rpg-systems-vol2) | [FREE 6-Script Core Starter ($0)](https://rererenren.gumroad.com/l/godot4-cozy-rpg-core-starter-free)
+- **2D Shaders, Weather & Game Feel Toolkit (10 Zero-Texture `.gdshader` + 6 GDScript Juice Modules + F5 Demo)**:
+  [Godot 4.3+ 2D Shaders, Weather & Game Feel Toolkit on Gumroad](https://rererenren.gumroad.com/l/godot4-cozy-rpg-shaders-juice-kit)
+- **All-In-One 10-in-1 Complete Cozy RPG Studio Master Suite (All 8 Art Pillars + 28 Scripts + 16 Shaders/FX)**:
+  [Godot 4.3+ Complete Cozy RPG Studio Master Suite on Gumroad](https://rererenren.gumroad.com/l/godot4-cozy-rpg-master-suite)
 - **Complete 8-Pillar Cozy RPG Art + UI + VFX + Audio Bundle (itch.io)**:
   [Cozy RPG Ultimate Bundle on itch.io](https://itch.io/s/238129/cozy-rpg-ultimate-bundle-tiles16-spritesuiiconssfxvfx)
 - **Free Pixel Starter Art + Runnable Core Scripts ($0 on itch.io)**:
